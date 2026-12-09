@@ -1,0 +1,13 @@
+
+name: infostock_dart
+description: API REST para gerenciamento de estoque utilizando Dart e MySQL.
+version: 1.0.0
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  http: ^1.6.0
+  mysql1: ^0.23.0
+  shelf: ^1.4.3
+  shelf_router: ^1.1.5
